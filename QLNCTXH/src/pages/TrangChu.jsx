@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import React from "react";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick-theme.css";
 import "slick-carousel/slick/slick.css";
@@ -21,6 +20,13 @@ const activities = [
         image: activity2,
         link: "#"
     },
+    {
+        title: "Vì cộng đồng",
+        description: "Các hoạt động vệ sinh môi trường, tuyên truyền bảo vệ sức khỏe cho người dân.",
+        image: activity3,
+        link: "#"
+    },
+
     {
         title: "Vì cộng đồng",
         description: "Các hoạt động vệ sinh môi trường, tuyên truyền bảo vệ sức khỏe cho người dân.",
